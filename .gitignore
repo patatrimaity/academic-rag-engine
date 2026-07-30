@@ -1,5 +1,16 @@
+# Virtual Environment
 venv/
-chroma_db/
+
+# Vector Database
+chroma_db/ 
+
 .cache/
+
+# Python Cache
 *.pyc
 __pycache__/
+
+# Secret Environment Keys
+.env
+
+uploads/
